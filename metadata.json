@@ -1,0 +1,5 @@
+{
+  "name": "Hybrid Insurance Architecture",
+  "description": "A visual proposal for a hybrid, failover-ready IT architecture for insurance agencies utilizing local N100 Mini PCs and Cloud VDS.",
+  "requestFramePermissions": []
+}
